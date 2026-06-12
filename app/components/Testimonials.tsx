@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Star, Quote } from "lucide-react";
+import { EASE } from "../lib/motion";
 
 const testimonials = [
   {
@@ -76,7 +77,7 @@ export default function Testimonials() {
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.7, ease: EASE }}
           className="text-center mb-16"
         >
           <span className="inline-block text-[#2563EB] text-sm font-semibold tracking-widest uppercase mb-4">
@@ -100,7 +101,7 @@ export default function Testimonials() {
               transition={{
                 duration: 0.6,
                 delay: (idx % 3) * 0.1,
-                ease: [0.22, 1, 0.36, 1],
+                ease: EASE,
               }}
               whileHover={{ y: -6, transition: { duration: 0.22 } }}
               className="relative bg-white rounded-2xl p-7 border border-slate-100"

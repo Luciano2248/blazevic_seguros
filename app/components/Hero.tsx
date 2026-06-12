@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { MessageCircle, ChevronDown, Shield, Zap, Users, Award } from "lucide-react";
+import { EASE } from "../lib/motion";
 
 const WA_LINK =
   "https://wa.me/542284471095?text=Hola%20Fabian%2C%20quiero%20recibir%20una%20cotizaci%C3%B3n.";
@@ -25,7 +26,7 @@ const itemVariants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.7, ease: EASE },
   },
 };
 

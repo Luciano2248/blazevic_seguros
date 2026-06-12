@@ -3,6 +3,7 @@
 import { useState, FormEvent } from "react";
 import { motion } from "framer-motion";
 import { Send, CheckCircle } from "lucide-react";
+import { EASE } from "../lib/motion";
 
 const INSURANCE_TYPES = [
   "Seleccionar...",
@@ -44,7 +45,7 @@ export default function ContactForm() {
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.8, ease: EASE }}
           >
             <span className="inline-block text-[#2563EB] text-sm font-semibold tracking-widest uppercase mb-5">
               Contacto rápido
@@ -77,7 +78,7 @@ export default function ContactForm() {
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.8, ease: EASE }}
           >
             <div className="bg-white rounded-3xl p-8 border border-slate-100 shadow-xl shadow-blue-900/8">
               {sent ? (

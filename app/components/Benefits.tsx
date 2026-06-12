@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { UserCheck, Zap, Target, HeartHandshake } from "lucide-react";
+import { EASE } from "../lib/motion";
 
 const benefits = [
   {
@@ -44,7 +45,7 @@ const cardVariants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.6, ease: EASE },
   },
 };
 
@@ -57,7 +58,7 @@ export default function Benefits() {
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.7, ease: EASE }}
           className="text-center mb-16 md:mb-20"
         >
           <span className="inline-block text-[#2563EB] text-sm font-semibold tracking-widest uppercase mb-4">
